@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "PhoneBox YouTube Ad Skipper",
+  "version": "1.0.0",
+  "description": "Clicks YouTube's Skip Ad button automatically. Part of PhoneBox.",
+  "content_scripts": [
+    {
+      "matches": ["https://www.youtube.com/*", "https://m.youtube.com/*"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}
